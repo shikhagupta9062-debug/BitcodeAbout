@@ -1,0 +1,654 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+
+/* body{
+    width:90px;
+    background-color: rgb(222, 15, 208);
+} */
+.nav {
+    /* background-color: rgb(159, 244, 12); */
+    width:99vw;
+    height:100px;
+    padding-top:10px;
+    position:absolute;
+    top:20px;
+    /* left:10px; */
+}
+.logo img{
+    width:150px;
+    height:90px;
+    padding-left:40px;
+    position:absolute;
+    top:20px;
+}
+.menu ul {
+    /* background-color: brown; */
+    list-style:none;
+    display:flex;
+    gap:20px;
+    font-size:15px;
+    text-decoration:none;
+    margin-left:250px;
+    padding-top:60px;
+    position:absolute;
+    top:0px;
+}
+.menu ul li a{
+    text-decoration:none;
+    color:white;
+}
+.menu ul li a:hover{
+    font-size:20px;
+} 
+.menu .dropdown {
+  list-style: none;
+  /* background-color: crimson; */
+  display: none;
+  position: absolute;
+  top:80px;
+  left:-80px;
+  background: rgb(69, 178, 192);
+  width:230px;
+  border-radius: 5px;
+  overflow: hidden;
+  padding-top:4px;
+}
+.dropdown li a {
+  color: black;
+  padding: 12px;
+}
+.dropdown li a:hover {
+  background: lightgray;
+  color: black;
+}
+.menu li:hover .dropdown {
+  display: block;
+}
+.menu .dropup {
+  list-style: none;
+  display: none;
+  position: absolute;
+  top: 80px;
+  left:30px;
+  background: rgb(69, 178, 192);
+  width: 300px;
+  border-radius:5px;
+  overflow: hidden;
+  padding-top:10px;
+}
+.dropup li a {
+  color: black;
+  padding: 12px;
+}
+.dropup li a:hover {
+  background: lightgray;
+  width:150px;
+  height:100px;
+  color: black;
+  font-size:10px;
+}
+.menu li:hover .dropup {
+  display: block;
+}
+.button button a{
+    background-color: aqua;
+    text-decoration:none;
+    color:white;
+    /* border-color:white; */
+    border-radius: 2px;;
+    padding:10px;
+    /* width:90px; */
+    height:30px;
+    margin-top:25px;
+    position:absolute;
+    top:30px;
+    right:60px;
+}
+.button button a:hover{
+    background-color: white;
+    color:black;
+    /* margin-top:25px; */
+}
+.content .img{
+    display:flex;
+    gap:50px;
+    width:99vw;
+    height:80vh;
+    background-image: url("https://bitcodes.co.in/wp-content/uploads/2024/05/bricks-chairs-classroom-2181920.jpg");
+    position:absolute;
+    top:0px;
+    background-size:99vw 80vh;
+    background-repeat: no-repeat;
+    background-color: brown;
+}
+.content .color{
+    background-color: rgb(15, 105, 81);
+    position:absolute;
+    top:0px;
+    width:99vw;
+    height:80vh;
+    opacity:0.7;
+}
+.content h1{
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:40px;
+    margin-left:0px;
+    position:absolute;
+    top:180px;
+    left:380px;
+    z-index:1;
+}
+.content p{
+    font-size:15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:900;
+    color:white;
+    position:absolute;
+    top:240px;
+    left:220px;
+    z-index:1;
+}
+.second{
+    display:flex;
+    gap:50px;
+    background-color:rgb(238, 232, 245);                         
+    width:99vw;
+    height:250vh;
+    margin:0px;
+}
+.box1{
+    width:25vw;
+    height:63vh;
+    background-color: white;
+    border:2px white solid;
+    padding:20px;
+    /* font-weight:50; */
+    position:absolute;
+    top:330px;
+    left:60px; 
+}
+.second .box1::before{
+    content:"";
+    width:40px;
+    height:3px;
+    background-color: black;
+    position:absolute;
+    top:20px;
+}
+.box1 h1{
+    color:rgb(31, 121, 146);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px;
+    padding-top:10px;
+    padding-left:50px;;
+}
+.box1 p{
+    font-size:15px;
+    padding-top:20px;
+}
+.box2 {
+    width:25vw;
+    height:63vh;
+    background-color: white;
+    border:2px white solid;
+    padding:20px;
+    /* font-weight:100; */
+    position:absolute;
+    top:330px;
+    left:345px; 
+}
+.second .box2::before{
+    content:"";
+    width:40px;
+    height:3px;
+    background-color: black;
+    position:absolute;
+    top:20px;
+}
+.box2 h1{
+    color:rgb(31, 121, 146);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px;
+    padding:10px;
+    text-align:center;
+}.box2 p{
+    font-size:15px;
+    padding-top:20px;
+}
+.box3{
+    width:25vw;
+    height:63vh;
+    background-color: white;
+    border:2px white solid;
+    padding:20px;
+    font-weight:100;
+    position:absolute;
+    top:330px;
+    left:620px; 
+}
+.second .box3::before{
+    content:"";
+    width:40px;
+    height:3px;
+    background-color: black;
+    position:absolute;
+    top:20px;
+}
+
+.box3 h1{
+    color:rgb(31, 121, 146);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px;
+    padding:10px;
+    text-align:center;
+}
+.box3 p{
+    font-size:15px;
+    padding-top:20px;
+}
+
+.second .cen{
+    /* background-color: black; */
+    color:rgb(31, 121, 146);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:720px;
+    left:330px;
+}
+.num1{
+    font-size:80px;
+    color:rgba(128, 128, 128,0.5);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:800px;
+    left:70px;
+}
+.para1 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size:20px;
+    width:30vw;
+    height:20vh;
+    position:absolute;
+    top:865px;
+    left:70px;
+}
+.para1 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    width:20vw;
+    height:20vh;
+    position:absolute;
+    top:900px;
+    left:70px;
+}
+.num2{
+    font-size:80px;
+    color:rgba(128, 128, 128,0.5);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:800px;
+    left:330px;
+}
+.para2 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size:20px;
+    width:30vw;
+    height:20vh;
+    position:absolute;
+    top:865px;
+    left:330px;
+}
+.para2 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    width:20vw;
+    height:20vh;
+    position:absolute;
+    top:900px;
+    left:330px;
+}
+.num3{
+    font-size:80px;
+    color:rgba(128, 128, 128,0.5);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:800px;
+    left:570px;
+}
+.para3 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size:20px;
+    width:30vw;
+    height:20vh;
+    position:absolute;
+    top:865px;
+    left:570px;
+}
+.para3 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    width:20vw;
+    height:20vh;
+    position:absolute;
+    top:900px;
+    left:570px;
+}
+.num4{
+    font-size:80px;
+    color:rgba(128, 128, 128,0.5);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:1000px;
+    left:70px;
+}
+.para4 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size:20px;
+    width:30vw;
+    height:20vh;
+    position:absolute;
+    top:1060px;
+    left:70px;
+}
+.para4 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    width:20vw;
+    height:20vh;
+    position:absolute;
+    top:1100px;
+    left:70px;
+}
+.num5{
+    font-size:80px;
+    color:rgba(128, 128, 128,0.5);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:1000px;
+    left:330px;
+}
+.para5 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size:20px;
+    width:30vw;
+    height:20vh;
+    position:absolute;
+    top:1060px;
+    left:330px;
+}
+.para5 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    width:20vw;
+    height:20vh;
+    position:absolute;
+    top:1100px;
+    left:330px;
+}
+.num6{
+    font-size:80px;
+    color:rgba(128, 128, 128,0.5);
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:1000px;
+    left:570px;
+}
+.para6 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    color:black;
+    font-size:20px;
+    width:30vw;
+    height:20vh;
+    position:absolute;
+    top:1060px;
+    left:570px;
+}
+.para6 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    width:20vw;
+    height:20vh;
+    position:absolute;
+    top:1100px;
+    left:570px;
+}
+.third{
+    background-color:rgb(211, 211, 236);   
+    margin:0px; 
+    width:99vw;
+    height:70vh;
+}
+.third .th1 h4{
+    color:black;
+    font-weight:"500";
+    font-size:15px;
+    position:absolute;
+    top:1260px;
+    left:70px;
+}
+.third .th1 p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    color:black;
+    position:absolute;
+    top:1290px;
+    left:60px;
+}
+.third .th2 h1{
+    color:rgb(31, 121, 146);
+    font-size:40px;
+    font-weight:1000;
+    position:absolute;
+    top:1270px;
+    left:250px;
+}
+.third .th2 p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:600;
+    width:20vw;
+    position:absolute;
+    top:1280px;
+    left:300px;
+}
+.third .th3 h1{
+    color:rgb(31, 121, 146);
+    font-size:40px;
+    font-weight:800;
+    position:absolute;
+    top:1270px;
+    left:380px;
+}
+.third .th3 p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:600;
+    width:20vw;
+    position:absolute;
+    top:1280px;
+    left:450px;
+}
+.third .th4 h1{
+    color:rgb(31, 121, 146);
+    font-size:40px;
+    font-weight:800;
+    position:absolute;
+    top:1270px;
+    left:550px;
+}
+.third .th4 p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:600;
+    width:20vw;
+    position:absolute;
+    top:1280px;
+    left:600px;
+}
+.third .th5 h1{
+    color:rgb(31, 121, 146);
+    font-size:40px;
+    font-weight:800;
+    position:absolute;
+    top:1270px;
+    left:690px;
+}
+.third .th5 p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:600;
+    width:20vw;
+    position:absolute;
+    top:1280px;
+    left:800px;
+}
+.third .block{
+    background-color:white;
+    width:70vw;
+    height:25vh;
+    padding:20px;
+    position:absolute;
+    top:1400px;
+    right:190px;
+    border-radius:9px;
+}
+.third .block h3{
+    color:rgb(31, 121, 146);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:20px;
+    font-weight:1000;
+    padding:5px;
+}
+.third .block p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:15px;
+    font-weight:100;
+    padding:5px;
+}
+.third .block button a{
+    background-color:rgb(8, 185, 234);
+    text-decoration:none;
+    font-family:'Times New Roman', Times, serif;
+    color:white;
+    font-size:15px;
+    padding:10px;
+    border:2px solid white;
+    border-radius:4px;
+    position:absolute;
+    top:40px;
+    right:30px;
+}
+.bottom{
+    background-color:rgb(40, 86, 85);
+    width:99vw;
+    height:80vh;  
+    color:white;      
+}
+.bottom .bot1{
+    font-size:13px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+    font-weight:100;
+    width:250px;
+    padding-top:60px;
+    padding-bottom:10px;
+    padding-left:50px;
+}
+.bottom .bot2{
+    padding-left:80px;
+    padding-top:30px;
+}
+.bottom .bot3 h1{
+    font-size:20px;
+    position:absolute;
+    top:1610px;
+    left:280px;
+}
+.bottom .bot3 ul li a{
+    width:20px;
+    text-decoration:none;
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+}
+.bottom .bot3 li{
+    list-style:none;
+    font-size:15px;
+    font-weight:100; 
+}
+.bottom .bot3 ul{
+    position:absolute;
+    top:1650px;
+    left:280px;   
+}
+.bottom .bot4 h1{
+    font-size:20px;
+    position:absolute;
+    top:1610px;
+    left:460px;    
+}
+.bottom .bot4 ul li a{
+    width:20px;
+    list-style:none;
+    text-decoration:none;
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:15px;
+}
+.bottom .bot4 li{
+    list-style:none;
+    font-size:15px;
+    font-weight:100;
+}
+.bottom .bot4 ul{
+    position:absolute;
+    top:1650px;
+    left:470px;    
+}
+.bottom .bot5 h1{
+    font-size:20px;
+    position:absolute;
+    top:1610px;
+    left:650px;    
+}
+.bottom .bot5 p{
+    font-size:15px;
+    font-weight:100; 
+    width:200px;
+    position:absolute;
+    top:1640px;
+    left:650px;    
+}
+footer{
+    text-align:center;
+    position:absolute;
+    left:250px; 
+    top:1890px;
+}
+@media screen and (max-width:1400px){
+    body{
+        width:100%;
+    }
+}
